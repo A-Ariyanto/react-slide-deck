@@ -1,0 +1,13 @@
+{
+  "admins": {
+    "hayden.smith@unsw.edu.au": {
+      "name": "admin",
+      "password": "admin",
+      "store": {
+        "name": " admin",
+        "height": 100
+      },
+      "sessionActive": false
+    }
+  }
+}
