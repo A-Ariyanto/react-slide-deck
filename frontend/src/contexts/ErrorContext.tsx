@@ -15,6 +15,10 @@ type ErrorContextValue = {
 
 const ErrorContext = createContext<ErrorContextValue | undefined>(undefined);
 
+/**
+ * A context provider that manages global error state for the application. It provides functions to show and dismiss
+ * error messages, which can be consumed by any component within the provider's tree.
+ */
 export const ErrorProvider = ({ children }: { children: ReactNode }) => {
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 

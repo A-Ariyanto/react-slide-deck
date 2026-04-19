@@ -382,10 +382,10 @@ const PresentationEditPage = ({ presentationId }: Props) => {
         ? { type: "image" as const, src: slideImageUrl }
         : draftSlideBackgroundType === "gradient"
           ? {
-              type: "gradient" as const,
-              from: slidePrimaryColor,
-              to: slideSecondaryColor,
-            }
+            type: "gradient" as const,
+            from: slidePrimaryColor,
+            to: slideSecondaryColor,
+          }
           : { type: "solid" as const, color: slidePrimaryColor };
 
     const defaultBackground =
@@ -393,10 +393,10 @@ const PresentationEditPage = ({ presentationId }: Props) => {
         ? { type: "image" as const, src: defaultImageUrl }
         : draftDefaultBackgroundType === "gradient"
           ? {
-              type: "gradient" as const,
-              from: defaultPrimaryColor,
-              to: defaultSecondaryColor,
-            }
+            type: "gradient" as const,
+            from: defaultPrimaryColor,
+            to: defaultSecondaryColor,
+          }
           : { type: "solid" as const, color: defaultPrimaryColor };
 
     const nextSlides = updateCurrentSlide(

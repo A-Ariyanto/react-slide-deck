@@ -3,6 +3,9 @@ import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { oneLight } from "react-syntax-highlighter/dist/esm/styles/prism";
 import { type Slide, type SlideBackground } from "../services/store";
 
+/**
+ * A helper function to detect the programming language of a code snippet based on simple heuristics.
+ */
 const detectCodeLanguage = (code: string): "c" | "python" | "javascript" => {
   const trimmed = code.trim();
 
@@ -41,6 +44,9 @@ type Props = {
   onNextSlide: () => void;
 };
 
+/**
+ * The main section of the presentation editor that manages the display and editing of slides.
+ */
 const PresentationSlidesViewport = ({
   currentSlide,
   presentationDefaultBackground,

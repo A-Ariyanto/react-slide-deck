@@ -16,6 +16,10 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal dialog for adding code to a presentation. It includes inputs for width, height, code content,
+ * and font size. The modal is accessible and can be customized with different headings and submit button labels.
+ */
 const PresentationAddCodeModal = ({
   isOpen,
   isSaving,

@@ -6,6 +6,10 @@ type Props = {
   onEditThumbnail: () => void;
 };
 
+/**
+ * The header section of the presentation editor. It displays the presentation name and provides buttons
+ * for navigating back, deleting the presentation,
+ */
 const PresentationHeaderSection = ({
   presentationName,
   onBack,

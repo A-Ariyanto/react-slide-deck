@@ -20,6 +20,11 @@ type ErrorResponse = {
   error?: string;
 };
 
+/**
+ * A service module that provides functions for handling authentication-related API calls, including
+ * logging in, registering, and logging out administrators. Each function sends a request to the appropriate
+ * endpoint and processes the response, throwing errors if the operation fails.
+ */
 export const loginAdmin = async (payload: LoginRequest): Promise<string> => {
   const response = await fetch(`${API_BASE_URL}/admin/auth/login`, {
     method: 'POST',
@@ -36,6 +41,10 @@ export const loginAdmin = async (payload: LoginRequest): Promise<string> => {
   return data.token;
 };
 
+/**
+ * Registers a new administrator by sending a POST request to the registration endpoint with the provided payload.
+ * If the registration is successful, it returns the authentication token. If it fails, it throws an error with the appropriate message.
+ */
 export const registerAdmin = async (payload: RegisterRequest): Promise<string> => {
   const response = await fetch(`${API_BASE_URL}/admin/auth/register`, {
     method: 'POST',
@@ -52,6 +61,11 @@ export const registerAdmin = async (payload: RegisterRequest): Promise<string> =
   return data.token;
 };
 
+/**
+ * Logs out the currently authenticated administrator by sending a POST request to the logout endpoint
+ * with the provided token. If the logout is successful, it returns a promise resolving to void. If it fails,
+ * it throws an error with the appropriate message.
+ */
 export const logoutAdmin = async (token: string): Promise<void> => {
   const response = await fetch(`${API_BASE_URL}/admin/auth/logout`, {
     method: 'POST',

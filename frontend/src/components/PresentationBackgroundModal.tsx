@@ -21,6 +21,11 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal dialog for editing the background of a presentation slide. It allows users to choose between
+ * solid color, gradient, or image backgrounds for both the current slide and default slide style. The
+ * modal is accessible and provides inputs for colors and image URLs based on the selected background type.
+ */
 const PresentationBackgroundModal = ({
   isOpen,
   isSaving,

@@ -17,6 +17,9 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal dialog for adding an image to a presentation. It includes inputs for width, height, image URL, alt text,
+ */
 const PresentationAddImageModal = ({
   isOpen,
   isSaving,

@@ -11,6 +11,10 @@ type Props = {
   onClose: () => void;
 };
 
+/**
+ * Helper function to convert a SlideBackground object into a CSS style object for rendering the slide
+ * thumbnail backgrounds. It handles
+ */
 const getBackgroundStyle = (
   background: SlideBackground | undefined,
 ): CSSProperties => {
@@ -36,6 +40,12 @@ const getBackgroundStyle = (
   };
 };
 
+/**
+ * A control panel for managing presentation slides. It displays thumbnails of all slides in a grid
+ * layout, allowing users to select a slide to edit or reorder slides via drag-and-drop. The currently
+ * active slide is highlighted, and the background of each thumbnail reflects the slide's background settings.
+ * The panel is accessible and prevents interaction with the background content while open.
+ */
 const PresentationSlideControlPanel = ({
   isOpen,
   slides,

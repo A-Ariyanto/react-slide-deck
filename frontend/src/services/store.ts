@@ -82,6 +82,12 @@ export type Slide = {
   elements?: SlideElement[];
 }
 
+/**
+ * A service module that provides functions for interacting with the application's store API, including
+ * fetching the current store data and updating it. The `getStore` function retrieves the current state of the store,
+ * while the `putStore` function updates the store with new data. Both functions require an authentication token and
+ * handle errors appropriately by throwing exceptions with relevant messages.
+ */
 const authHeaders = (token: string): Record<string, string> => ({
   'Content-Type': 'application/json',
   Authorization: `Bearer ${token}`,

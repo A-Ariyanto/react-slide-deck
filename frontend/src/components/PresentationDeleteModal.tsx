@@ -5,6 +5,11 @@ type Props = {
   onConfirm: () => void;
 };
 
+/**
+ * A modal dialog for confirming the deletion of a presentation. It prompts the user with a simple
+ * "Are you sure?" message and provides "Yes" and "No" buttons to confirm or cancel the action.
+ * The modal is accessible and prevents interaction with the background content while open.
+ */
 const PresentationDeleteModal = ({
   isOpen,
   isDeleting,

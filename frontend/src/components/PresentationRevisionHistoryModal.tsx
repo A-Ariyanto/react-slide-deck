@@ -8,10 +8,18 @@ type Props = {
   onClose: () => void;
 };
 
+/**
+ * A modal dialog for viewing and restoring presentation revision history.
+ */
 const formatSavedAt = (savedAt: number): string => {
   return new Date(savedAt).toLocaleString();
 };
 
+/**
+ * A modal dialog for viewing and restoring presentation revision history. It displays a list of saved
+ * snapshots with their timestamps and provides a "Restore" button for each entry. The modal is accessible
+ * and prevents interaction with the background content while open.
+ */
 const PresentationRevisionHistoryModal = ({
   isOpen,
   isSaving,

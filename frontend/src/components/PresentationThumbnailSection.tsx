@@ -10,6 +10,11 @@ type Props = {
   onClose: () => void;
 };
 
+/**
+ * A modal component that allows users to view and edit the thumbnail of a presentation.
+ * It includes an input field for the thumbnail URL, a preview of the current thumbnail, and
+ * buttons to save changes or clear the thumbnail.
+ */
 const PresentationThumbnailSection = ({
   isOpen,
   presentationName,

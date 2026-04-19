@@ -7,6 +7,10 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal component that allows users to edit the title of a presentation. It includes an input
+ * field for the title and buttons to save or cancel changes.
+ */
 const PresentationTitleModal = ({
   isOpen,
   value,

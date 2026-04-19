@@ -20,6 +20,10 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal dialog for adding text to a presentation. It includes inputs for width, height, text content, font size, color, and font family.
+ * The modal is accessible and can be customized with different headings and submit button labels.
+ */
 const PresentationAddTextModal = ({
   isOpen,
   isSaving,

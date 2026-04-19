@@ -6,6 +6,9 @@ type Props = {
   onSelectSlide: (_index: number) => void;
 };
 
+/**
+ * A component that renders a horizontal list of tabs representing each slide in the presentation.
+ */
 const PresentationSlideTabs = ({
   slides,
   currentSlideIndex,

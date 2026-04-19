@@ -15,6 +15,13 @@ import { useError, ErrorProvider } from "./contexts/ErrorContext";
 import PresentationEditPage from "./pages/PresentationEditPage";
 import PresentationPreviewPage from "./pages/PresentationPreviewPage";
 
+/**
+ * The main App component that handles routing and global state for the application. It listens to
+ * changes in the URL path and renders the appropriate page component based on the current route.
+ * It also checks for authentication on protected routes and redirects to the landing page if the
+ * user is not authenticated. Additionally, it displays error messages using a global error context
+ * and an error popup component.
+ */
 const renderCurrentPage = (currentPath: string) => {
   const previewPresentationId = getPreviewPresentationIdFromPath(currentPath);
   if (previewPresentationId) {
@@ -37,6 +44,9 @@ const renderCurrentPage = (currentPath: string) => {
   }
 };
 
+/**
+ * The AppShell component is responsible for managing the current route and rendering the appropriate page component.
+ */
 const AppShell = () => {
   const [currentPath, setCurrentPath] = useState(window.location.pathname);
   const { errorMessage, dismissError } = useError();
@@ -73,6 +83,9 @@ const AppShell = () => {
   );
 };
 
+/**
+ * The main App component that wraps the AppShell with the ErrorProvider to provide global error handling context to the entire application.
+ */
 const App = () => {
   return (
     <ErrorProvider>

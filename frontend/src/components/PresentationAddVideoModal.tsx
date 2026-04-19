@@ -16,6 +16,9 @@ type Props = {
   onSave: () => void;
 };
 
+/**
+ * A modal dialog for adding a video to a presentation. It includes inputs for width, height, video URL, and autoplay option.
+ */
 const PresentationAddVideoModal = ({
   isOpen,
   isSaving,

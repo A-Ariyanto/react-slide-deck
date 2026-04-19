@@ -14,6 +14,10 @@ type Props = {
   onOpenRevisionHistory: () => void;
 };
 
+/**
+ * A toolbar component for the presentation slides section. It provides buttons for adding text, images,
+ * videos, and code to the current slide,
+ */
 const PresentationSlidesToolbar = ({
   isSaving,
   onDeleteSlide,

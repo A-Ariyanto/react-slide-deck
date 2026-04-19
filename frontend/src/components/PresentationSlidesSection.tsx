@@ -42,6 +42,12 @@ type Props = {
   onSelectSlide: (_index: number) => void;
 };
 
+/**
+ * The main section of the presentation editor that manages the display and editing of slides.
+ * It includes a toolbar for adding elements and managing slides, a viewport for editing the current slide,
+ * and tabs for navigating between slides. The component also handles opening the slide control panel for
+ * reordering slides and provides callbacks for all user interactions related to slide editing.
+ */
 const PresentationSlidesSection = ({
   slides,
   presentationDefaultBackground,
