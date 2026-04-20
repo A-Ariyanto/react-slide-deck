@@ -1,1 +1,1 @@
-export const API_BASE_URL = `react-slide-deck-be.vercel.app`;
+export const API_BASE_URL = `https://react-slide-deck-be.vercel.app`;
